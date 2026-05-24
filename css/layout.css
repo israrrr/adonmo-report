@@ -1,0 +1,152 @@
+/* The Structural Grid & Media Queries (Using Native Nesting & Math) */
+
+:root {
+    /* The master desktop reading width */
+    --content-max-width: 1200px;
+    /* Fluid padding that shrinks on mobile */
+    --pad-x: clamp(24px, 5vw, 60px);
+    --pad-y: clamp(60px, 8vw, 120px);
+}
+
+/* THE AGENCY TRICK: 
+  This math dynamically centers content on screens larger than 1200px 
+  without needing extra wrappers in the HTML.
+*/
+.cover,
+.disclaimer,
+.toc,
+.section,
+.closing,
+.footer {
+    padding-inline: max(var(--pad-x), calc((100% - var(--content-max-width)) / 2));
+}
+
+.cover {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    background: var(--ink);
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+    padding-block: 0;
+}
+
+.toc {
+    background: var(--warm);
+    padding-block: 80px;
+    border-bottom: 1px solid var(--rule);
+}
+
+.section {
+    padding-block: var(--pad-y);
+    border-bottom: 1px solid var(--rule);
+
+    &.alt {
+        background: var(--white);
+    }
+}
+
+/* ─── GRID SYSTEMS ─── */
+
+.section-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 56px;
+    width: 100%;
+    max-width: 960px;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+.toc-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    width: 100%;
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    width: 100%;
+    margin: 48px 0;
+    background: var(--rule);
+
+    /* Tablet Breakpoint */
+    @media (max-width: 1024px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Mobile Breakpoint */
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    width: 100%;
+    margin: 48px 0;
+    background: var(--rule);
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    width: 100%;
+    margin: 48px 0;
+    background: var(--rule);
+
+    @media (max-width: 1024px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+.closing {
+    background: var(--ink);
+    color: var(--white);
+    padding-block: var(--pad-y);
+    border-bottom: none;
+}
+
+/* Footer (Updated with Inner Wrapper for Grid Discipline) */
+.footer {
+    background: #0D0C0B;
+    padding-block: 32px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+}

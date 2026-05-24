@@ -1,0 +1,49 @@
+/* The Reset, Grid Background, and Lenis Boilerplate */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Lenis Recommended Boilerplate */
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+    pointer-events: none;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* A11Y/QA Lead: Env safe area inset fix for mobile sticky elements */
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+.hr {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 64px 0;
+    max-width: 840px;
+}

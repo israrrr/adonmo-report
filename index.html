@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>AdOnMo — Perception Gap Report</title>
+
+    <meta name="description"
+        content="A market-evidence report on the perception gap between AdOnMo's self-serve DOOH platform and the buyer segment it was built for.">
+    <meta property="og:title" content="AdOnMo — Perception Gap Report">
+    <meta property="og:description"
+        content="A focused diagnosis and friction-reduction recommendations based on public data.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,800;1,400;1,600&family=Instrument+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cover">
+        <div class="cover-top">
+            <div class="cover-logo">Israr Ahmed · Perception Gap Analysis</div>
+            <div class="cover-date">May 2026</div>
+        </div>
+        <div class="cover-body">
+            <div class="cover-tag">AdOnMo.com and book.adonmo.com · Public Data Report</div>
+            <h1 class="cover-title">
+                The product<br>is ready.<br>
+                <em>The buyer<br>isn't convinced.</em>
+            </h1>
+            <p class="cover-sub">
+                A market-evidence report on the perception gap between AdOnMo's self-serve DOOH platform and the buyer
+                segment it was built for — with a focused diagnosis and friction-reduction recommendations. Built
+                entirely on publicly available data.
+            </p>
+        </div>
+        <div class="cover-bg-text" aria-hidden="true">A</div>
+        <div class="cover-bottom">
+            <span>Public Data Only</span>
+            <span>Israr Ahmed</span>
+        </div>
+    </header>
+
+    <section class="disclaimer">
+        <strong>Data Scope &amp; Limitation:</strong> This report is built exclusively on publicly available information
+        — AdOnMo's website, press coverage, funding announcements, market research, and competitor data. No internal
+        data, platform analytics, conversion rates, session recordings, or customer research was accessed. Where
+        internal data exists, it would sharpen or contradict specific findings here — particularly around which buyer
+        segments are arriving on book.adonmo.com, where they are dropping off, and what their pre-purchase behaviour
+        looks like. <strong>This report diagnoses one specific, externally observable problem: the psychological
+            friction a first-time buyer encounters before committing to the platform.</strong> Internal data would
+        unlock the full picture.
+    </section>
+
+    <!-- ═══ TOC ═══ -->
+    <nav class="toc" aria-label="Table of Contents">
+        <div class="toc-label">Contents</div>
+        <div class="toc-grid">
+            <a href="#s1" class="toc-item">
+                <div class="toc-num">01</div>
+                <div class="toc-text">
+                    <h4>Market Context</h4>
+                    <p>India DOOH market size, growth, and where AdOnMo sits within it</p>
+                </div>
+            </a>
+            <a href="#s2" class="toc-item">
+                <div class="toc-num">02</div>
+                <div class="toc-text">
+                    <h4>AdOnMo — What the Public Record Shows</h4>
+                    <p>Network scale, funding, product capability, stated positioning</p>
+                </div>
+            </a>
+            <a href="#s3" class="toc-item">
+                <div class="toc-num">03</div>
+                <div class="toc-text">
+                    <h4>Competitive Landscape</h4>
+                    <p>Three-layer competitive map — direct, adjacent, and structural</p>
+                </div>
+            </a>
+            <a href="#s4" class="toc-item">
+                <div class="toc-num">04</div>
+                <div class="toc-text">
+                    <h4>The Perception Gap — Diagnosed</h4>
+                    <p>Two observable problems on the platform, grounded in evidence</p>
+                </div>
+            </a>
+            <a href="#s5" class="toc-item">
+                <div class="toc-num">05</div>
+                <div class="toc-text">
+                    <h4>The Psychology of the Problem</h4>
+                    <p>Why the right buyer disqualifies themselves before clicking</p>
+                </div>
+            </a>
+            <a href="#s6" class="toc-item">
+                <div class="toc-num">06</div>
+                <div class="toc-text">
+                    <h4>Recommendations</h4>
+                    <p>Friction-reduction, cognitive load, and trust architecture</p>
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <section class="section" id="s1">
+        <div class="section-header">
+            <div class="section-num">01</div>
+            <div class="section-head-text">
+                <div class="section-label">Market Context</div>
+                <h2 class="section-title">India's DOOH market is in<br><em>a high-growth inflection.</em></h2>
+            </div>
+        </div>
+
+        <div class="data-grid">
+            <div class="data-card">
+                <div class="data-num">₹6,500<span>Cr</span></div>
+                <div class="data-label">Total India OOH market value in 2025, growing at 10–15% year-on-year</div>
+                <div class="data-source">AdGully / Adonmo, Oct 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">₹700<span>Cr</span></div>
+                <div class="data-label">DOOH's current share of total OOH — representing 12% of a ₹6,500 Cr market</div>
+                <div class="data-source">AdGully / Adonmo, Oct 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">14<span>%</span></div>
+                <div class="data-label">CAGR of India DOOH market 2025–2030, projected to reach USD 620 million by 2030
+                </div>
+                <div class="data-source">MarkNtel Advisors, 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">17<span>%</span></div>
+                <div class="data-label">Projected DOOH share of all OOH revenues by 2027, per EY's 2025 report</div>
+                <div class="data-source">EY — A Studio Called India, 2025</div>
+            </div>
+        </div>
+
+        <p class="prose">India currently has approximately 1,85,000 DOOH screens nationwide. Of these, 16% are
+            large-format displays (60 inches and above), which deliver significantly higher recall and engagement than
+            standard screens. The sector is growing faster than overall advertising spend, driven by urbanisation,
+            programmatic buying adoption, and declining LED panel costs that make digital screens economically viable in
+            locations previously reserved for static print.</p>
+
+        <blockquote class="callout">
+            <p>"The next wave of growth is being driven by SMEs and regional advertisers. With lower entry costs and
+                modular campaign options, DOOH is increasingly accessible to smaller businesses looking to reach local
+                audiences."</p>
+            <cite>AdGully Market Report — November 2025</cite>
+        </blockquote>
+
+        <p class="prose">This shift is directly relevant to AdOnMo's self-serve platform. The market is moving toward
+            the buyer AdOnMo has built for. The question is whether the platform's narrative is moving toward that buyer
+            at the same speed.</p>
+
+        <p class="prose">As a data point on the SME opportunity: by December 2024, India had over 5.7 crore registered
+            MSMEs, employing more than 24 crore people — representing a potential advertiser base that has historically
+            been entirely outside outdoor advertising's reach. The accessibility gap has been operational; AdOnMo has
+            closed it. The remaining gap is perceptual.</p>
+    </section>
+
+    <section class="section alt" id="s2">
+        <div class="section-header">
+            <div class="section-num">02</div>
+            <div class="section-head-text">
+                <div class="section-label">What The Public Record Shows</div>
+                <h2 class="section-title">AdOnMo — <em>the numbers,<br>the product, the position.</em></h2>
+            </div>
+        </div>
+
+        <div class="data-grid">
+            <div class="data-card">
+                <div class="data-num">50,000<span>+</span></div>
+                <div class="data-label">Digital screens across 27 cities, making it India's largest residential digital
+                    screen network</div>
+                <div class="data-source">Exchange4media, Aug 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">$55<span>mn</span></div>
+                <div class="data-label">Total funding raised. Investors include Zomato, Bace Capital, Astarc Ventures,
+                    Mumbai Angel Network</div>
+                <div class="data-source">Exchange4media, Aug 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">₹134<span>Cr</span></div>
+                <div class="data-label">Annual revenue as of March 2025, crossing ₹150 Cr milestone in the last four
+                    years</div>
+                <div class="data-source">Tracxn, 2025</div>
+            </div>
+            <div class="data-card">
+                <div class="data-num">86<span>%</span></div>
+                <div class="data-label">Market share in programmatic DOOH in India — the dominant player in this
+                    sub-category</div>
+                <div class="data-source">Adonmo.com / Our Products</div>
+            </div>
+        </div>
+
+        <p class="prose">Founded in 2016 by Sravanth Gajula and Sandeep Bommireddi, AdOnMo pivoted from an earlier
+            concept (TaxiDroppers) to focus on lift lobby screens in residential apartment complexes — a category that
+            did not exist as a formal advertising medium in India at the time. That early-mover decision, sustained over
+            a decade, produced what is now a structural moat: 50,000 screens across 27 cities that no competitor has
+            come close to replicating at scale.</p>
+
+        <p class="prose"><strong>book.adonmo.com</strong> is the self-serve expression of that network. Publicly, it
+            offers: city and location selection, transparent pricing with online booking discount, no minimum spend, no
+            sales calls, campaign tracking, and a team that reviews and manages every plan. The platform states it was
+            built for "national advertisers, regional challengers, agencies, and fast-moving consumer brands."</p>
+
+        <blockquote class="callout">
+            <p>"We spent 10 years building the network. It takes you 5 minutes to use it."</p>
+            <cite>Adonmo.com — Platform headline, May 2026</cite>
+        </blockquote>
+
+        <p class="prose">Three additional performance statistics published on AdOnMo's own product page are notable as
+            evidence of the platform's effectiveness once a buyer is inside the ecosystem:</p>
+
+        <div class="two-col">
+            <article class="col-block">
+                <div class="col-label">Stated metric — source: adonmo.com</div>
+                <h3>77% of viewers search the brand online after seeing an AdOnMo screen ad</h3>
+                <p>This is a significant cross-channel signal. It means DOOH on AdOnMo's network drives measurable
+                    digital behaviour — closing the gap between physical visibility and online attribution. This metric
+                    is not surfaced prominently on book.adonmo.com.</p>
+            </article>
+            <article class="col-block">
+                <div class="col-label">Stated metric — source: adonmo.com</div>
+                <h3>65% of high-value purchase decisions are influenced after seeing an AdOnMo screen</h3>
+                <p>High-value decisions include real estate, financial products, and healthcare — exactly the categories
+                    the platform's gated community audience makes. This is outcome proof, not delivery proof. It is
+                    currently buried in the product section, not visible to first-time buyers.</p>
+            </article>
+        </div>
+
+        <p class="prose">The gap between the performance evidence that exists and where it is placed in the buyer's
+            journey is one of the most observable, correctable issues on the platform — visible from the outside without
+            any internal data.</p>
+    </section>
+
+    <section class="section" id="s3">
+        <div class="section-header">
+            <div class="section-num">03</div>
+            <div class="section-head-text">
+                <div class="section-label">Competitive Landscape</div>
+                <h2 class="section-title">Three layers of competition.<br><em>Only one that actually matters.</em></h2>
+            </div>
+        </div>
+
+        <p class="prose">The competitive map has three distinct layers. Understanding which layer is relevant to
+            AdOnMo's self-serve platform is critical — because the strategic response to each is entirely different.</p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Company</th>
+                        <th>Category</th>
+                        <th>Location Type</th>
+                        <th>Self-Serve</th>
+                        <th>Min. Budget</th>
+                        <th>Agency Required</th>
+                        <th>Residential Focus</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>AdOnMo</td>
+                        <td>Residential DOOH</td>
+                        <td>Gated communities, corporate parks</td>
+                        <td><span class="dot-yes">●</span> Yes</td>
+                        <td>₹15,000</td>
+                        <td><span class="dot-no">●</span> No</td>
+                        <td><span class="dot-yes">●</span> Primary</td>
+                    </tr>
+                    <tr>
+                        <td>adooh.in</td>
+                        <td>Residential DOOH (startup)</td>
+                        <td>Residential areas</td>
+                        <td><span class="dot-no">●</span> No</td>
+                        <td>Not disclosed</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td><span class="dot-yes">●</span> Primary</td>
+                    </tr>
+                    <tr>
+                        <td>Bellplus Media</td>
+                        <td>DOOH — Residential + Mall</td>
+                        <td>Residential, malls</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td>Not disclosed</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td><span class="dot-part">●</span> Secondary</td>
+                    </tr>
+                    <tr>
+                        <td>JCDecaux India</td>
+                        <td>Premium OOH/DOOH</td>
+                        <td>Airports, metros, street furniture</td>
+                        <td><span class="dot-no">●</span> No</td>
+                        <td>High</td>
+                        <td><span class="dot-yes">●</span> Yes</td>
+                        <td><span class="dot-no">●</span> No</td>
+                    </tr>
+                    <tr>
+                        <td>Laqshya Media</td>
+                        <td>Traditional + DOOH</td>
+                        <td>Highways, transit, large format</td>
+                        <td><span class="dot-no">●</span> No</td>
+                        <td>High</td>
+                        <td><span class="dot-yes">●</span> Yes</td>
+                        <td><span class="dot-no">●</span> No</td>
+                    </tr>
+                    <tr>
+                        <td>Times OOH</td>
+                        <td>Premium transit OOH</td>
+                        <td>Airports, metro, high-traffic urban</td>
+                        <td><span class="dot-no">●</span> No</td>
+                        <td>High</td>
+                        <td><span class="dot-yes">●</span> Yes</td>
+                        <td><span class="dot-no">●</span> No</td>
+                    </tr>
+                    <tr>
+                        <td>Moving Walls</td>
+                        <td>Programmatic DOOH (tech layer)</td>
+                        <td>Multiple — programmatic buying</td>
+                        <td><span class="dot-part">●</span> Platform</td>
+                        <td>Not disclosed</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td><span class="dot-no">●</span> No</td>
+                    </tr>
+                    <tr>
+                        <td>FlashDOOH</td>
+                        <td>Mobile DOOH (taxi-top)</td>
+                        <td>Transit — taxi tops, mobile screens</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td>Not disclosed</td>
+                        <td><span class="dot-part">●</span> Partial</td>
+                        <td><span class="dot-no">●</span> No</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <blockquote class="callout">
+            <p>AdOnMo is the only player in India that combines residential network scale, 100% share of voice per
+                property, self-serve access, transparent pricing, and proof of delivery — simultaneously. No competitor
+                holds all five. This is the actual moat.</p>
+        </blockquote>
+
+        <p class="prose"><strong>The competitive insight that matters most:</strong> JCDecaux, Laqshya, and Times OOH
+            are not competing for AdOnMo's target buyer. They serve brands that already have agencies, established media
+            budgets, and prior experience with outdoor advertising. AdOnMo's self-serve platform is not replacing those
+            players — it is unlocking a buyer segment that has never been in the outdoor advertising market at all. The
+            real competition is not another media company. It is the buyer's own belief that this format is inaccessible
+            to them.</p>
+    </section>
+
+    <section class="section alt" id="s4">
+        <div class="section-header">
+            <div class="section-num">04</div>
+            <div class="section-head-text">
+                <div class="section-label">The Perception Gap — Diagnosed</div>
+                <h2 class="section-title">Two observable gaps.<br><em>Both externally visible.<br>Both correctable.</em>
+                </h2>
+            </div>
+        </div>
+
+        <p class="prose">Based on public data — the platform itself, stated positioning, press coverage, and industry
+            behaviour — two distinct perception gaps are observable without any internal data. These are structural, not
+            cosmetic. They explain why the platform may not be converting the buyer it was built for, at the rate the
+            product deserves.</p>
+
+        <div class="problem-list">
+            <div class="prob-row">
+                <div class="prob-type">Gap One<br>Pre-Platform</div>
+                <div class="prob-content">
+                    <h4>The right buyer is not arriving because they have already ruled themselves out</h4>
+                    <p>The primary target for book.adonmo.com — regional D2C brand, real estate developer, local chain,
+                        first-time outdoor advertiser — carries a specific prior belief about outdoor advertising: that
+                        it requires large budgets, agency relationships, long lead times, and opaque reporting. This
+                        belief was accurate under the old model of outdoor advertising. AdOnMo has operationally
+                        dismantled every one of these barriers. But the buyer's mental script has not updated, because
+                        AdOnMo's current messaging does not speak to that script before asking for a booking decision.
+                    </p>
+                    <p class="evidence">Evidence: The platform headline currently reads "Your Story. Our Screens.
+                        Everywhere." — a benefit statement that assumes the buyer already intends to advertise outdoors.
+                        It does not address the buyer who has never considered it because they assumed it wasn't for
+                        them. The ₹15,000 entry point — the single most powerful script-breaking fact on the platform —
+                        is not the first thing a new visitor reads.</p>
+                </div>
+            </div>
+
+            <div class="prob-row">
+                <div class="prob-type">Gap Two<br>On-Platform</div>
+                <div class="prob-content">
+                    <h4>Buyers who arrive face identity uncertainty that the platform does not resolve before asking
+                        them to commit</h4>
+                    <p>A buyer who reaches book.adonmo.com encounters a property-first browsing flow: choose city,
+                        browse locations, see pricing. This is a logical flow for a buyer who already knows they want
+                        DOOH and is comparing options. It is a disorienting flow for a first-time buyer who does not yet
+                        know how many screens they need, which communities are right for their audience, or whether the
+                        format works for their specific category. The platform currently answers delivery anxiety (proof
+                        of ad running via live dashboard, transparent pricing) but does not answer outcome anxiety (does
+                        this work for a brand like mine?) before asking for a commitment.</p>
+                    <p class="evidence">Evidence: AdOnMo's own data — published on adonmo.com/our-products — states that
+                        77% of viewers search the brand online after seeing an AdOnMo screen, and 65% of high-value
+                        purchase decisions are influenced by AdOnMo screens. Neither statistic is visible to a
+                        first-time buyer on book.adonmo.com during the pre-booking browsing phase. Outcome proof that
+                        exists is not being placed where outcome anxiety lives.</p>
+                </div>
+            </div>
+
+            <div class="prob-row">
+                <div class="prob-type">What This<br>Is Not</div>
+                <div class="prob-content">
+                    <h4>This is not a product problem, a pricing problem, or a market timing problem</h4>
+                    <p>The product is operationally excellent. The pricing is genuinely accessible — ₹15,000 is lower
+                        than the mental barrier most first-time buyers carry. The market is growing at 14% CAGR with
+                        SMEs and regional brands explicitly identified as the next major buyer segment. The gap is
+                        entirely narrative and psychological. It lives in the distance between what AdOnMo has built and
+                        what the buyer believes before they interact with it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="s5">
+        <div class="section-header">
+            <div class="section-num">05</div>
+            <div class="section-head-text">
+                <div class="section-label">The Psychology of the Problem</div>
+                <h2 class="section-title">Why the right buyer<br><em>disqualifies themselves<br>before they click.</em>
+                </h2>
+            </div>
+        </div>
+
+        <p class="prose">The buyer behaviour described above is not unique to outdoor advertising. It follows a
+            well-established pattern in how people make first-time purchasing decisions in categories they have no prior
+            experience with. Three mechanisms are operating simultaneously, each adding cognitive load before the buyer
+            reaches the booking decision.</p>
+
+        <div class="problem-list">
+            <div class="prob-row">
+                <div class="prob-type">Mechanism 1<br>Prior Script</div>
+                <div class="prob-content">
+                    <h4>The buyer is running on an outdated prediction about what outdoor advertising is</h4>
+                    <p>The brain's primary function is prediction — it generates expectations based on prior experience
+                        and filters new information through those expectations. A brand manager who has never booked
+                        outdoor advertising arrives at the platform carrying a script built from second-hand knowledge:
+                        "OOH is expensive, opaque, and requires an agency." This script was written by how outdoor
+                        advertising actually worked for decades. It is factually outdated. But it is neurologically
+                        live. The platform needs to address and disrupt this script in the first 10 seconds of the
+                        experience — before the buyer applies it as a filter to everything they then see.</p>
+                    <p class="evidence">Industry context: The same pattern is documented in market research on DOOH
+                        adoption barriers — the number one stated barrier for SME advertisers is not cost but
+                        unfamiliarity with the format and a belief that it "isn't for businesses like ours."
+                        (AdGully/Adonmo, Oct 2025)</p>
+                </div>
+            </div>
+
+            <div class="prob-row">
+                <div class="prob-type">Mechanism 2<br>Identity Gap</div>
+                <div class="prob-content">
+                    <h4>The buyer cannot see themselves in the product's current framing</h4>
+                    <p>People make purchasing decisions partly based on identity — whether the product matches how they
+                        see themselves and their business. The platform's current stated audience is "national
+                        advertisers, regional challengers, agencies, and fast-moving consumer brands." This is four
+                        different buyer types in one sentence. For a Jaipur-based real estate developer or a D2C
+                        skincare brand running their first outdoor campaign, none of these descriptions is a clear
+                        mirror. The buyer needs to see evidence of a brand specifically like theirs — same size, same
+                        category, similar budget — having used this platform successfully before they are ready to
+                        commit.</p>
+                    <p class="evidence">Market evidence: A Jaipur-based fashion startup ran a 10-day LED campaign in
+                        early 2025 using DOOH to promote a seasonal sale. A Lucknow dental clinic chain used digital
+                        transit shelters for festive discounts. These SME use cases are happening in the market — but
+                        they are not the cases being shown to the first-time buyer on book.adonmo.com. (AdGully, Nov
+                        2025)</p>
+                </div>
+            </div>
+
+            <div class="prob-row">
+                <div class="prob-type">Mechanism 3<br>Commitment Cost</div>
+                <div class="prob-content">
+                    <h4>The first purchase is framed as a decision, not an experiment</h4>
+                    <p>Psychologically, a commitment and an experiment carry different risk profiles. A commitment
+                        requires the buyer to be right — if the campaign doesn't work, they made a wrong decision, which
+                        carries identity cost. An experiment only requires the buyer to be curious — if the campaign
+                        doesn't produce the expected result, that is data, not failure. The platform's current framing —
+                        "Start your first campaign" — positions the first purchase as a commitment. The ₹15,000 minimum
+                        exists but is not framed as a low-cost test. Reframing the entry point as a deliberate trial —
+                        with the explicit expectation that the first campaign is about learning — removes the identity
+                        risk and makes the decision psychologically easier to take.</p>
+                </div>
+            </div>
+        </div>
+
+        <blockquote class="callout">
+            <p>The combined cognitive load of these three mechanisms — script, identity, and commitment cost — means the
+                buyer is doing significant mental work before they make any decision. Every additional friction point on
+                the platform compounds this load. Reducing it does not require rebuilding the product. It requires
+                restructuring the narrative sequence the buyer moves through.</p>
+        </blockquote>
+    </section>
+
+    <section class="section alt" id="s6">
+        <div class="section-header">
+            <div class="section-num">06</div>
+            <div class="section-head-text">
+                <div class="section-label">Recommendations</div>
+                <h2 class="section-title">Six friction points.<br><em>Six observable corrections.</em></h2>
+            </div>
+        </div>
+
+        <p class="prose">These recommendations address the two perception gaps identified in Section 04. Each is
+            actionable without internal data access — they are based on what is observable on the public-facing
+            platform. Internal data would allow prioritisation of these by actual drop-off rate and buyer segment.</p>
+
+        <div class="steps">
+            <article class="step">
+                <div class="step-tag">Pre-Platform</div>
+                <div class="step-num">R1</div>
+                <h4>Lead with the script-breaking belief, not the benefit statement</h4>
+                <p>The headline should name the belief the buyer is carrying and dismantle it before anything else.
+                    "You've probably assumed outdoor advertising wasn't for you. It is — from ₹15,000." The ₹15,000
+                    figure belongs in the headline, not in the feature list. It is the single most powerful fact on the
+                    platform and currently the least visible.</p>
+            </article>
+            <article class="step">
+                <div class="step-tag">Pre-Platform</div>
+                <div class="step-num">R2</div>
+                <h4>Build category-specific entry narratives for the top 3–5 buyer types</h4>
+                <p>A D2C skincare brand, a real estate developer, and a regional hospital are different buyers with
+                    different scripts. Each needs a specific mirror — a short case narrative with their category, a
+                    similar budget, a specific city, and a real outcome. Not a generic case study. A precise reflection.
+                    This can exist as landing page variants or within the guided entry flow.</p>
+            </article>
+            <article class="step">
+                <div class="step-tag">Pre-Platform</div>
+                <div class="step-num">R3</div>
+                <h4>Add a transitional CTA for the unconvinced buyer</h4>
+                <p>Currently, the only ask is "book a campaign." A transitional CTA — "See what a campaign looks like
+                    for your brand" — serves the buyer who is curious but not ready. A 3-question guided input
+                    (category, city, budget) that surfaces a sample campaign with estimated reach and real screen photos
+                    converts a hesitant browser into a warm buyer, without requiring commitment.</p>
+            </article>
+            <article class="step">
+                <div class="step-tag">On-Platform</div>
+                <div class="step-num">R4</div>
+                <h4>Surface outcome proof before the booking step, not after</h4>
+                <p>The 77% post-ad search rate and 65% high-value decision influence statistic are published on
+                    adonmo.com but invisible during the booking flow on book.adonmo.com. Outcome anxiety peaks just
+                    before commitment. These statistics belong immediately before the booking step — not in the product
+                    documentation the buyer will never read before their first purchase.</p>
+            </article>
+            <article class="step">
+                <div class="step-tag">On-Platform</div>
+                <div class="step-num">R5</div>
+                <h4>Reframe the first booking as an experiment, not a decision</h4>
+                <p>"Don't commit to outdoor advertising. Test it first. 2 weeks, one community, real data. Then decide."
+                    This framing removes identity risk from the first purchase. The buyer is not betting on outdoor
+                    advertising — they are gathering evidence. This is psychologically safer and is consistent with the
+                    ₹15,000 entry point that already exists structurally.</p>
+            </article>
+            <article class="step">
+                <div class="step-tag">On-Platform</div>
+                <div class="step-num">R6</div>
+                <h4>Add a guided path for buyers who don't yet know what they need</h4>
+                <p>The current browse-by-location flow serves buyers who know what they want. A parallel guided entry —
+                    "Who are you trying to reach? Where do they live? What's your budget?" — then surfaces a recommended
+                    plan. This reduces the cognitive load of an unfamiliar decision environment. The buyer feels
+                    understood before they commit, which is itself a trust signal.</p>
+            </article>
+        </div>
+
+        <hr class="hr">
+
+        <p class="prose"><strong>Priority order without internal data:</strong> R1 and R3 address the pre-platform gap —
+            the buyer who is not arriving. These have the highest potential leverage because they affect the top of the
+            funnel before any platform interaction. R4 and R5 address the on-platform gap — the buyer who arrives but
+            does not convert. R2 and R6 deepen both. If internal data is available, conversion drop-off analysis would
+            sharpen this prioritisation significantly.</p>
+    </section>
+
+    <section class="section closing" id="close">
+        <div class="section-label">The Core Finding</div>
+        <h2 class="section-title">One sentence.</h2>
+
+        <br>
+
+        <blockquote class="callout">
+            <p>AdOnMo has built the right product at the right price in the right market — the gap is entirely in the
+                distance between what the platform offers and what the right buyer believes before they experience it.
+            </p>
+        </blockquote>
+
+        <p class="prose">This report has not hypothesised a problem. It has identified two observable gaps — one before
+            the platform, one on it — grounded in public data, stated metrics, and documented buyer behaviour patterns
+            in adjacent markets. Both gaps are solvable without rebuilding the product. Both require narrative
+            restructuring, not technical change.</p>
+
+        <p class="prose">What internal data would unlock: precise identification of which buyer segments are arriving,
+            where they are dropping off, what their browsing behaviour looks like before exit, and whether the
+            perception gap is concentrated in particular cities or categories. That data would allow the recommendations
+            above to be sequenced, weighted, and measured. Without it, this report provides directional accuracy. With
+            it, it becomes an executable roadmap.</p>
+
+        <p class="prose">The problem being solved here is psychological. It lives in the buyer's head, not in the
+            product. The solution is reducing the cognitive load and friction that sits between the buyer's first
+            awareness of the platform and their first booking — by closing the distance between what AdOnMo is and what
+            the right buyer currently believes it to be.</p>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <span>Israr Ahmed · Perception Gap Analysis for AdOnMo · May 2026</span>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

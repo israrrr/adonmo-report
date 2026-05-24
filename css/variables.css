@@ -1,0 +1,21 @@
+/* The Brand DNA */
+
+:root {
+    /* Brand Palette */
+    --ink: #111010;
+    --paper: #F5F1EA;
+    --warm: #EDE7D9;
+    --rule: #C8BFA8;
+    --accent: #B5390A;
+    --mid: #6B6356;
+    --light: #938879;
+    --white: #FDFAF5;
+
+    /* Typography */
+    --font-sans: 'Instrument Sans', sans-serif;
+    --font-serif: 'EB Garamond', serif;
+
+    /* Motion Engine Variables */
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-fast: 0.2s var(--ease-out-expo);
+}
